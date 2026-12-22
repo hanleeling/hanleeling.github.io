@@ -85,3 +85,16 @@ Fellowships & Awards
 **2024** — Distinguished Teaching Assistant Award, Chinese Program, University of Washington
 
 **2019–2023** — Ministry of Education Government Scholarship for Overseas Study, Taiwan *(full tuition and living stipend)*
+
+
+Languages
+======
+
+- **Mandarin Chinese:** Native
+- **English:** Near-native
+- **Japanese:** Advanced
+- **Korean:** Intermediate–Advanced
+- **French:** Basic
+
+**Additional language training:** Mongolian, Manchu, Hebrew, Latin, and Tibetan.
+
