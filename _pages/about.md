@@ -21,3 +21,9 @@ My research outside Chinese includes comparative work on the Jê languages in Br
 ## Research Interests
 
 Historical linguistics · Comparative reconstruction · Sound change · Strengthening ·  Diachronic phonology · Chinese dialectology · Xiang Chinese · Northern Jê languages
+
+## Languages
+
+Mandarin Chinese (native), English (near-native), Japanese (advanced), Korean (intermediate–advanced), and French (basic).
+
+I have also studied Mongolian, Manchu, Hebrew, Latin, and Tibetan.
